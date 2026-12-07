@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /RR/*.mp4
+
+Sitemap: https://dinlon5566.com/DPRKmap/sitemap.xml
